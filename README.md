@@ -1,26 +1,40 @@
-# React starter kit with Appwrite
+# KodeoStories
 
-Kickstart your React development with this ready-to-use starter project integrated with [Appwrite](https://www.appwrite.io)
+A React + Vite starter project with Appwrite backend integration. 
 
-## 🚀Getting started
+## 🚀 Quick Start
 
-###
-Clone the Project
-Clone this repository to your local machine using Git:
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/keatonfreed/KodeoStories
+   cd KodeoStories
+   ```
 
-`git clone https://github.com/appwrite/starter-for-react`
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-## 🛠️ Development guid
-1. **Configure Appwrite**<br/>
-   Navigate to `.env` and update the values to match your Appwrite project credentials.
-2. **Customize as needed**<br/>
-   Modify the starter kit to suit your app's requirements. Adjust UI, features, or backend
-   integrations as per your needs.
-3. **Install dependencies**<br/>
-   Run `npm install` to install all dependencies.
-4. **Run the app**<br/>
-   Start the project by running `npm run dev`.
+3. **Configure Appwrite**
+   - Update `.env` with your [Appwrite](https://appwrite.io) project credentials
 
-## 💡 Additional notes
-- This starter project is designed to streamline your React development with Appwrite.
-- Refer to the [Appwrite documentation](https://appwrite.io/docs) for detailed integration guidance.
+4. **Run the app**
+   ```bash
+   npm run dev
+   ```
+
+## 🛠️ Built With
+
+- React 19
+- Vite
+- Appwrite
+- Tailwind CSS
+
+## 📚 Resources
+
+- [Appwrite Documentation](https://appwrite.io/docs)
+- [React Documentation](https://react.dev)
+
+## 📄 License
+
+MIT
